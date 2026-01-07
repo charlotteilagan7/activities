@@ -1,0 +1,2 @@
+# activities
+JS activities
